@@ -1,10 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=160&section=header&text=M.%20Tuaha%20Siddiqui&fontSize=50&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=62&descAlign=60" alt="Header Image" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=160&section=header&text=M.%20Tuaha%20Siddiqui&fontSize=50&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=62&descAlign=60" width="100%" alt="Header Image" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF99&center=true&vCenter=true&width=500&lines=Building+with+PHP+%26+Laravel;Mastering+Modern+JavaScript;Lifelong+Learner;Crafting+Web+Experiences" alt="Typing SVG" />
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF99&center=true&vCenter=true&width=350&lines=Building+with+PHP+%26+Laravel;Mastering+Modern+JavaScript;Lifelong+Learner;Crafting+Web+Experiences" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF99&center=true&vCenter=true&width=500&lines=Building+with+PHP+%26+Laravel;Mastering+Modern+JavaScript;Lifelong+Learner;Crafting+Web+Experiences" width="100%" alt="Typing SVG" />
+    </picture>
   </a>
   <br/>
   <a href="https://gun.lol/2tde" target="_blank">
@@ -29,9 +32,10 @@
     <td width="50%" align="center" valign="top">
       <h3><img src="https://img.shields.io/badge/Tech_Arsenal-111111?style=flat-square&logo=tools&logoColor=00FF99" alt="Tech Arsenal" /></h3>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,py&perline=6&theme=dark" alt="Tech Stack 1" /><br/>
-        <img src="https://skillicons.dev/icons?i=bootstrap,jquery,angular,dotnet,laravel,cs&perline=6&theme=dark" alt="Tech Stack 2" /><br/>
-        <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&perline=4&theme=dark" alt="Tech Stack 3" />
+        <picture>
+          <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,php,py,bootstrap,jquery,angular,dotnet,laravel,cs,mysql,git,github,vscode&perline=4&theme=dark" />
+          <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,py,bootstrap,jquery,angular,dotnet,laravel,cs,mysql,git,github,vscode&perline=6&theme=dark" width="100%" alt="Tech Stack" />
+        </picture>
       </a>
     </td>
   </tr>
@@ -69,7 +73,7 @@
 </table>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&cache_seconds=0" alt="Programming Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&cache_seconds=0" width="100%" alt="Programming Quote" />
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=60&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=60&section=footer" width="100%" alt="Footer" />
 </div>
